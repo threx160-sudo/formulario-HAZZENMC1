@@ -1,0 +1,77 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(135deg,#ff6600,#1a1a1a);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    background:#000;
+    border-bottom:3px solid orange;
+}
+
+header h1{
+    margin:0;
+    font-size:50px;
+    color:orange;
+}
+
+header p{
+    margin:5px;
+    opacity:0.8;
+}
+
+section{
+    margin:20px auto;
+    width:90%;
+    max-width:700px;
+    background:#111;
+    padding:20px;
+    border-radius:15px;
+    border:1px solid #333;
+}
+
+input, textarea, select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    border:none;
+    background:#222;
+    color:white;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:orange;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+.adminBox{
+    border:2px solid orange;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:15px;
+    margin-top:10px;
+    border-left:5px solid orange;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    opacity:0.7;
+}

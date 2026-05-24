@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAZZENMC • Sistema</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>HAZZENMC</h1>
+    <p>Sistema de Formulários</p>
+</header>
+
+<section id="loginBox">
+    <h2>LOGIN</h2>
+    <input id="email" placeholder="Digite seu email">
+    <button onclick="login()">ENTRAR</button>
+</section>
+
+<main id="app" style="display:none">
+
+    <section>
+        <h2>Usuário</h2>
+        <p id="userInfo"></p>
+    </section>
+
+    <section>
+        <h2>Formulário</h2>
+
+        <input id="nick" placeholder="Nick">
+        <input id="discord" placeholder="Discord">
+        <input id="idade" type="number" placeholder="Idade">
+
+        <select id="cargo">
+            <option>Administrador</option>
+            <option>Moderador</option>
+            <option>Staff</option>
+        </select>
+
+        <textarea id="motivo" placeholder="Motivo"></textarea>
+
+        <button onclick="enviar()">ENVIAR</button>
+    </section>
+
+    <section>
+        <h2>Painel Admin</h2>
+
+        <input id="novoAdmin" placeholder="Adicionar admin">
+        <button onclick="addAdmin()">ADICIONAR</button>
+
+        <div id="painel"></div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
